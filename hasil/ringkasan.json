@@ -1,0 +1,136 @@
+{
+  "data": {
+    "jumlah": 150000,
+    "gagal_bayar": {
+      "latih": 0.1313,
+      "uji": 0.129,
+      "OOT 2015": 0.1461
+    }
+  },
+  "fitur": [
+    "fico_range_low",
+    "annual_inc",
+    "avg_cur_bal",
+    "bc_open_to_buy",
+    "dti",
+    "acc_open_past_24mths",
+    "home_ownership",
+    "rasio_pinjaman",
+    "percent_bc_gt_75",
+    "mths_since_recent_inq",
+    "lama_riwayat_kredit",
+    "purpose",
+    "num_actv_rev_tl",
+    "lama_kerja"
+  ],
+  "poin_awal": 570,
+  "skala": {
+    "skor_dasar": 600,
+    "odds_dasar": 10,
+    "PDO": 50
+  },
+  "model": {
+    "FICO saja": {
+      "Gini latih": 0.1935,
+      "Gini uji": 0.1882,
+      "Gini OOT 2015": 0.2035,
+      "KS OOT 2015": 0.1498,
+      "AUC OOT 2015": 0.6018
+    },
+    "Scorecard": {
+      "Gini latih": 0.3394,
+      "Gini uji": 0.3148,
+      "Gini OOT 2015": 0.3345,
+      "KS OOT 2015": 0.2452,
+      "AUC OOT 2015": 0.6673
+    },
+    "Grade LendingClub": {
+      "Gini latih": 0.3081,
+      "Gini uji": 0.2872,
+      "Gini OOT 2015": 0.3587,
+      "KS OOT 2015": 0.2666,
+      "AUC OOT 2015": 0.6794
+    },
+    "Gradient boosting": {
+      "Gini latih": 0.4136,
+      "Gini uji": 0.3366,
+      "Gini OOT 2015": 0.3559,
+      "KS OOT 2015": 0.2626,
+      "AUC OOT 2015": 0.6779
+    },
+    "Scorecard + grade": {
+      "Gini latih": 0.3647,
+      "Gini uji": 0.3353,
+      "Gini OOT 2015": 0.3791,
+      "KS OOT 2015": 0.2762,
+      "AUC OOT 2015": 0.6896
+    }
+  },
+  "gini_oot_ci95": {
+    "FICO saja": [
+      0.1918,
+      0.2185
+    ],
+    "Scorecard": [
+      0.3215,
+      0.3457
+    ],
+    "Grade LendingClub": [
+      0.3458,
+      0.3705
+    ],
+    "Gradient boosting": [
+      0.342,
+      0.3665
+    ],
+    "Scorecard + grade": [
+      0.3665,
+      0.3917
+    ]
+  },
+  "psi_terbesar": 0.0176,
+  "EAD": 0.5755,
+  "LGD": 0.8855,
+  "EL_oot_juta": 41.36,
+  "rugi_oot_juta": 47.86,
+  "batas_skor": 526,
+  "pd_impas": 0.2179,
+  "strategi": {
+    "Setujui semua": {
+      "disetujui": 1.0,
+      "gagal bayar": 0.1461,
+      "pokok hilang (juta $)": 47.8589,
+      "laba (juta $)": 9.1765
+    },
+    "Tolak secara acak": {
+      "disetujui": 0.8699,
+      "gagal bayar": 0.1458,
+      "pokok hilang (juta $)": 41.6008,
+      "laba (juta $)": 7.9358
+    },
+    "FICO saja": {
+      "disetujui": 0.8699,
+      "gagal bayar": 0.1374,
+      "pokok hilang (juta $)": 39.8524,
+      "laba (juta $)": 9.1165
+    },
+    "Grade LendingClub": {
+      "disetujui": 0.8699,
+      "gagal bayar": 0.1249,
+      "pokok hilang (juta $)": 33.5163,
+      "laba (juta $)": 10.8891
+    },
+    "Scorecard, skor ≥ 526": {
+      "disetujui": 0.8699,
+      "gagal bayar": 0.1265,
+      "pokok hilang (juta $)": 36.4355,
+      "laba (juta $)": 10.9606
+    },
+    "Gradient boosting": {
+      "disetujui": 0.8699,
+      "gagal bayar": 0.1258,
+      "pokok hilang (juta $)": 34.9205,
+      "laba (juta $)": 11.4933
+    }
+  }
+}
