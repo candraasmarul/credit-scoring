@@ -1,5 +1,7 @@
 # Credit Scoring: Memprediksi Gagal Bayar Pinjaman Online
 
+[Read in English](README.en.md)
+
 Proyek data science dari data mentah sampai keputusan bisnis: pemohon mana yang aman disetujui, di skor berapa batasnya, dan alasan apa yang bisa diberikan kepada pemohon yang ditolak.
 
 | Hasil di 50.000 pinjaman tahun 2015, yang tidak dipakai melatih model | |
